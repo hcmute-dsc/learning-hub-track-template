@@ -26,5 +26,5 @@ Thêm hoặc sửa bài học, bài tập thì tự kiểm tra (không áp dụn
 - [ ] **T2 Giải thích trước:** đã làm thử bài tập chỉ với những gì bài học đã viết; mỗi khối lệnh có "Đọc hiểu"
 - [ ] **T3 Mô hình:** khái niệm có trạng thái hoặc dễ nhầm có sơ đồ hoặc bảng so sánh
 - [ ] **T4 Thực tế:** chương có đoạn "Ngoài thực tế"
-- [ ] **T5 Cài đặt:** mọi thứ cần cài, cần cấu hình đã có trong `docs/setup.md`; lệnh chạy được trên Windows lẫn macOS/Linux
+- [ ] **T5 Cài đặt:** mọi thứ cần cài, cần cấu hình đã có trong `docs/setup.md`; lệnh chạy được trên Windows lẫn macOS/Linux; lệnh khác nhau theo hệ điều hành viết thành tab `os=`
 - [ ] **T6 Hỏi bài:** bảng "Khi bị lỗi" nhắc hỏi mentor, kể cả hỏi riêng
