@@ -14,7 +14,7 @@ Giữ nguyên, chỉ sửa tên mentor và kênh. Phần cài công cụ riêng 
 
 ## 1. Chuẩn bị chung
 
-**Terminal.** Trên Windows, track này dùng **PowerShell** (mở Start, gõ "PowerShell"). macOS và Linux dùng **Terminal**. Lệnh nào khác nhau giữa hai loại, bài học sẽ ghi cả hai.
+**Terminal.** Trên Windows, track này dùng **PowerShell** (mở Start, gõ "PowerShell"). macOS và Linux dùng **Terminal**. Lệnh nào khác nhau giữa hai loại, bài học hiện thành các tab **Windows / macOS / Linux**: chọn tab đúng máy bạn rồi chép lệnh.
 
 **Git.**
 

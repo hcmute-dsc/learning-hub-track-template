@@ -95,6 +95,24 @@ Những chỗ hay bị quên:
   - Windows không có sẵn `openssl`;
   - `export X=1` (bash) hay `$env:X = "1"` (PowerShell).
 
+**Lệnh khác nhau theo hệ điều hành thì viết thành tab `os=`**, không viết câu kiểu "Trên Windows gõ …" hay "(Windows: `curl.exe`)". Đặt các khối code liền nhau (chỉ cách nhau dòng trống), mỗi khối ghi `os=` sau tên ngôn ngữ; hub hiện chúng thành tab **Windows / macOS / Linux**:
+
+````markdown
+```powershell os=windows
+curl.exe http://localhost:8080
+```
+
+```bash os=macos,linux
+curl http://localhost:8080
+```
+````
+
+- Giá trị: `windows`, `macos`, `linux`, chữ thường, cách nhau bằng dấu phẩy. Mỗi hệ điều hành chỉ có trong **một** khối của nhóm.
+- macOS và Linux thường chung một khối `os=macos,linux`. Chỉ tách khi lệnh khác nhau (ví dụ `open` và `xdg-open`, `brew` và `apt`).
+- Chỉ tách khi lệnh **thật sự khác nhau**. Lệnh chạy được ở mọi nơi thì giữ một khối thường (ví dụ `-v "${PWD}:/app"` chạy được cả PowerShell lẫn bash).
+- Giữ tối đa một câu ngắn nói *vì sao* lệnh Windows khác, nếu câu đó giúp người học hiểu.
+- Khối kết quả (`text`) và bảng tra cứu trong `docs/setup.md` vẫn viết bình thường.
+
 **Tự kiểm tra:** cài từ đầu trên một máy (hoặc tài khoản người dùng) mới, chỉ theo `docs/setup.md`. Thiếu bước nào thì thêm bước đó.
 
 ## T6. Hỏi bài
