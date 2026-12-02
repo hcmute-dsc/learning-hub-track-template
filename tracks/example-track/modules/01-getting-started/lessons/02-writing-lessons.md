@@ -35,7 +35,7 @@ curl.exe https://learn.hcmute-dsc.io.vn
 curl https://learn.hcmute-dsc.io.vn
 ```
 
-`curl` trong PowerShell là một lệnh khác, nên Windows dùng `curl.exe`. Quy tắc đầy đủ ở `TEACHING.md`, mục T5.
+`curl` trong PowerShell là một lệnh khác, nên Windows dùng `curl.exe`. Quy tắc đầy đủ ở [mục T5 của TEACHING.md](https://github.com/hcmute-dsc/learning-hub-track-template/blob/main/TEACHING.md#t5-cài-đặt).
 
 ## Bảng
 
@@ -51,6 +51,29 @@ curl https://learn.hcmute-dsc.io.vn
 ```markdown
 ![Sơ đồ](../../../assets/diagram.png)
 ```
+
+## Link tới trang hoặc bài khác
+
+Nhắc tới trang, mục, bài hay bài tập khác của track thì **gắn link**, đừng chỉ ghi tên để người học tự đi tìm. Dùng đường dẫn tương đối, tính từ file đang viết; nói tới một mục thì thêm `#anchor`. Hub tự đổi link thành trang tương ứng:
+
+```markdown
+Cài Git theo [mục 1 của Chuẩn bị máy](../../../docs/setup.md#1-chuẩn-bị-chung).
+Xem lại [bài mẫu dạy theo chuẩn](03-teaching-standard.md).
+Rồi làm [bài tập Chuẩn bị môi trường](../exercises/setup-check/statement.md).
+```
+
+Kết quả trong bài này: cài Git theo [mục 1 của Chuẩn bị máy](../../../docs/setup.md#1-chuẩn-bị-chung), xem lại [bài mẫu dạy theo chuẩn](03-teaching-standard.md), rồi làm [bài tập Chuẩn bị môi trường](../exercises/setup-check/statement.md).
+
+| Nhắc tới | Link tới file |
+| --- | --- |
+| tab **Chuẩn bị máy** | `docs/setup.md` (không viết "tab Cài đặt": tab đã đổi tên) |
+| tab **Tài liệu thêm** | `docs/resources.md` |
+| tab **Từ vựng** | `glossary.yaml` |
+| bài học | file `.md` của bài trong `lessons/` |
+| bài tập | `statement.md` của bài tập |
+| mục trong cùng trang | chỉ `#anchor`, ví dụ `[ở trên](#khối-code)` |
+
+Anchor là tiêu đề viết thường, bỏ dấu câu, khoảng trắng thành `-`, giữ chữ tiếng Việt: "## 1. Chuẩn bị chung" → `#1-chuẩn-bị-chung`. Validator báo lỗi nếu file hoặc anchor không có thật. Chi tiết: [CONTENT-SPECIFICATION §3.1b](https://github.com/hcmute-dsc/learning-hub-docs/blob/main/docs/product/CONTENT-SPECIFICATION.md#31b-trang-cấp-track--docssetupmd-docsresourcesmd-learning-hub44), đoạn "Tham chiếu nội bộ phải là link".
 
 ## Lưu ý
 

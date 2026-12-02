@@ -85,7 +85,7 @@ git status
 **Đọc hiểu**
 
 - `echo "Xin chào" > index.html` tạo file `index.html` có một dòng.
-- `git status` hiện `Untracked files: index.html`: file mới, Git chưa theo dõi (bảng ở mục 2).
+- `git status` hiện `Untracked files: index.html`: file mới, Git chưa theo dõi ([bảng ở mục 2](#2-bốn-trạng-thái-của-một-file-tiêu-chí-t3)).
 
 ```bash
 git add index.html
@@ -114,9 +114,9 @@ Vì sao làm vậy: nếu ai cũng sửa thẳng trên `main` thì một lỗi n
 
 | Lỗi | Vì sao | Cách sửa |
 | --- | --- | --- |
-| `Author identity unknown` khi commit | chưa khai báo tên và email | làm mục "Chuẩn bị chung" ở trang **Cài đặt** của track |
+| `Author identity unknown` khi commit | chưa khai báo tên và email | làm [mục Chuẩn bị chung của Chuẩn bị máy](../../../docs/setup.md#1-chuẩn-bị-chung) |
 | `fatal: not a git repository` | đang đứng ngoài thư mục đã `git init` | `cd` vào đúng thư mục |
-| Lỗi khác, hoặc chưa hiểu vì sao | | nhắn mentor của track, công khai hay **nhắn riêng** đều được (trang **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu vì sao | | nhắn mentor của track, công khai hay **nhắn riêng** đều được (xem [mục Hỏi ở đâu của Chuẩn bị máy](../../../docs/setup.md#5-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

@@ -15,6 +15,7 @@ Closes #
 
 - [ ] Validator chạy xanh trên máy (`node ../learning-hub/packages/content/dist/cli.js .`)
 - [ ] Không đổi `uid` của bài đã có
+- [ ] Câu nào nhắc tới trang, mục, bài hay bài tập khác của track đều là link tương đối (tab `docs/setup.md` tên là **Chuẩn bị máy**)
 - [ ] Nội dung lấy từ nguồn khác đã ghi nguồn và tác giả
 - [ ] Sửa lỗi kiến thức/đáp án: đã ghi lỗi gì và vì sao sai ở mục "Thay đổi gì?"
 
