@@ -26,6 +26,7 @@ Mọi bài học và bài tập phải đạt 6 tiêu chí trong [TEACHING.md](T
 - Bài mới cần `uid` mới: `node -e "console.log(crypto.randomUUID())"`.
 - Repo chỉ có **một** thư mục `tracks/<slug>/`, tên trùng `slug` trong `track.yaml`.
 - Mỗi bài học và bài tập phải có tên trong `module.yaml`, nếu không sẽ bị lỗi "orphan".
+- **Nhắc tới trang, mục, bài hay bài tập khác của track thì gắn link tương đối**, kèm `#anchor` khi nói tới một mục. Ví dụ từ `modules/01-x/lessons/02-y.md`: `[mục 2 của Chuẩn bị máy](../../../docs/setup.md#2-cài-công-cụ-của-track)`. Tab của `docs/setup.md` tên là **Chuẩn bị máy**, không còn là "Cài đặt". Chi tiết: [đặc tả §3.1b](https://github.com/hcmute-dsc/learning-hub-docs/blob/main/docs/product/CONTENT-SPECIFICATION.md#31b-trang-cấp-track--docssetupmd-docsresourcesmd-learning-hub44), đoạn "Tham chiếu nội bộ phải là link"; bài mẫu [`02-writing-lessons.md`](tracks/example-track/modules/01-getting-started/lessons/02-writing-lessons.md#link-tới-trang-hoặc-bài-khác).
 - Không dùng HTML chạy được code (`<script>`, `<iframe>`, `onclick=`…) ngoài khối code.
 - Lời giải và test ẩn của bài `code` **không** đặt ở repo công khai này (đặc tả §3.6, §3.8).
 - Nội dung lấy từ nguồn khác: ghi nguồn và tác giả trong PR, và trong `track.yaml` (`source`) nếu là cả track.

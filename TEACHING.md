@@ -113,6 +113,14 @@ curl http://localhost:8080
 - Giữ tối đa một câu ngắn nói *vì sao* lệnh Windows khác, nếu câu đó giúp người học hiểu.
 - Khối kết quả (`text`) và bảng tra cứu trong `docs/setup.md` vẫn viết bình thường.
 
+**Bài học nhắc tới bước cài đặt thì gắn link** tới đúng mục, đừng viết "xem tab Cài đặt". Trên site, `docs/setup.md` là tab **Chuẩn bị máy**. Dùng link tương đối tính từ file bài học, kèm `#anchor` của mục:
+
+```markdown
+Cài Git theo [mục 1 của Chuẩn bị máy](../../../docs/setup.md#1-chuẩn-bị-chung).
+```
+
+Bảng "Khi bị lỗi" (T6) cũng vậy: `[mục Hỏi ở đâu của Chuẩn bị máy](../../../docs/setup.md#5-hỏi-ở-đâu)`. Quy tắc này áp dụng cho mọi chỗ nhắc tới trang, bài hay bài tập khác ([đặc tả §3.1b](https://github.com/hcmute-dsc/learning-hub-docs/blob/main/docs/product/CONTENT-SPECIFICATION.md#31b-trang-cấp-track--docssetupmd-docsresourcesmd-learning-hub44), đoạn "Tham chiếu nội bộ phải là link"). Validator báo lỗi nếu file hoặc anchor không có thật.
+
 **Tự kiểm tra:** cài từ đầu trên một máy (hoặc tài khoản người dùng) mới, chỉ theo `docs/setup.md`. Thiếu bước nào thì thêm bước đó.
 
 ## T6. Hỏi bài

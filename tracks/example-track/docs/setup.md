@@ -1,7 +1,10 @@
 <!--
-Trang "Cài đặt" của track (tuỳ chọn). Site hiện nó ở tab "Cài đặt" của trang track và nhắc
-người vừa enroll mở nó trước bài đầu tiên. Markdown thuần: KHÔNG có phần đầu `---` và không cần
+Trang "Chuẩn bị máy" của track (tuỳ chọn). Site hiện nó ở tab "Chuẩn bị máy" của trang track và
+nhắc người vừa enroll mở nó trước bài đầu tiên. Markdown thuần: KHÔNG có phần đầu `---` và không cần
 tiêu đề `#` (site tự đặt tiêu đề). Track không cần cài gì thì xóa file này.
+Bài học nhắc tới trang này thì gắn link tương đối, kèm #anchor khi nói tới một mục, ví dụ từ
+modules/01-x/lessons/02-y.md: [mục 2 của Chuẩn bị máy](../../../docs/setup.md#2-cài-công-cụ-của-track).
+Đừng viết "tab Cài đặt": tab đã đổi tên thành "Chuẩn bị máy".
 Đặc tả: CONTENT-SPECIFICATION §3.1b trong learning-hub-docs.
 -->
 
@@ -59,7 +62,7 @@ Thấy dòng `git version 2.x` và tên của bạn là xong.
 | Lỗi | Cách sửa |
 | --- | --- |
 | `git: command not found` | Mở lại Terminal sau khi cài; trên Windows, chọn "Git from the command line" khi cài |
-| `Author identity unknown` khi commit | Chạy hai lệnh `git config` ở mục 1 |
+| `Author identity unknown` khi commit | Chạy hai lệnh `git config` ở [mục 1](#1-chuẩn-bị-chung) |
 
 ## 5. Hỏi ở đâu
 
